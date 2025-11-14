@@ -9,6 +9,7 @@ const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
   const [username, setUsername] = useState(
    import.meta.env.VITE_PLACEHOLDER_USERNAME || ""
   );
+  
   const [password, setPassword] = useState(
     import.meta.env.VITE_PLACEHOLDER_PASSWORD || ""
   );
